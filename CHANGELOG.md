@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.22.0](https://github.com/promhippie/scw_exporter/compare/v2.21.0...v2.22.0) (2026-11-30)
+
+### Features
+
+* **minor:** update module github.com/scaleway/scaleway-sdk-go to v1.41.0 ([#416](https://github.com/promhippie/scw_exporter/issues/416)) ([fb921d8](https://github.com/promhippie/scw_exporter/commit/fb921d865cea9bc7cdd840ac9fd4ec872dc3f610))
+
+### Bugfixes
+
+* **build:** pass GOARM for arm/v6 and arm/v7 docker builds ([44db679](https://github.com/promhippie/scw_exporter/commit/44db679adb108ff6814a41d36899effac98145c7))
+* **patch:** update module github.com/scaleway/scaleway-sdk-go to v1.40.1 ([#410](https://github.com/promhippie/scw_exporter/issues/410)) ([dd4e3cd](https://github.com/promhippie/scw_exporter/commit/dd4e3cd87d9940068376d44ed9a09feebc68bfc5))
+
 ## [2.21.0](https://github.com/promhippie/scw_exporter/compare/v2.20.4...v2.21.0) (2026-11-23)
 
 ### Features
