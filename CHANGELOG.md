@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.23.0](https://github.com/promhippie/scw_exporter/compare/v2.22.0...v2.23.0) (2026-12-07)
+
+### Features
+
+* **minor:** update alpine docker tag to v3.25 ([b33754b](https://github.com/promhippie/scw_exporter/commit/b33754b411a37cd38ce5b3470773af15b8eec0f2))
+
 ## [2.22.0](https://github.com/promhippie/scw_exporter/compare/v2.21.0...v2.22.0) (2026-11-30)
 
 ### Features
