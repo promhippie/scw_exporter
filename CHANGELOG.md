@@ -1,5 +1,20 @@
 # Changelog
 
+## [2.24.0](https://github.com/promhippie/scw_exporter/compare/v2.23.0...v2.24.0) (2026-12-15)
+
+### Features
+
+* **minor:** update module github.com/scaleway/scaleway-sdk-go to v1.42.0 ([#428](https://github.com/promhippie/scw_exporter/issues/428)) ([0856235](https://github.com/promhippie/scw_exporter/commit/0856235109abbfb3e93e219af60aa44b3f9efb08))
+* **minor:** update module github.com/scaleway/scaleway-sdk-go to v1.43.0 ([#442](https://github.com/promhippie/scw_exporter/issues/442)) ([efb60a1](https://github.com/promhippie/scw_exporter/commit/efb60a118104ca1d9189d5fb86bfeeef9f219947))
+* **minor:** update module github.com/urfave/cli/v3 to v3.15.0 ([#437](https://github.com/promhippie/scw_exporter/issues/437)) ([02bd9e5](https://github.com/promhippie/scw_exporter/commit/02bd9e53371415992b7c5c56b6273fbb237f9e7f))
+
+### Bugfixes
+
+* **deps:** update golang:1.27.5-alpine docker digest to 116c17d ([#435](https://github.com/promhippie/scw_exporter/issues/435)) ([f7e2503](https://github.com/promhippie/scw_exporter/commit/f7e2503a25d21e7c32e47f5b902fb06dfeabe8bc))
+* **patch:** update golang docker tag to v1.27.5 ([#429](https://github.com/promhippie/scw_exporter/issues/429)) ([8908b75](https://github.com/promhippie/scw_exporter/commit/8908b754eb02fe5c58530edf30a70a26654e5a71))
+* **patch:** update module github.com/urfave/cli/v3 to v3.15.1 ([#439](https://github.com/promhippie/scw_exporter/issues/439)) ([fe454b5](https://github.com/promhippie/scw_exporter/commit/fe454b58d64c311c0828f0a0f02554feb894aebf))
+* **patch:** update module github.com/urfave/cli/v3 to v3.15.2 ([#440](https://github.com/promhippie/scw_exporter/issues/440)) ([6e1cd35](https://github.com/promhippie/scw_exporter/commit/6e1cd351e5ae7cd59acb1dbb45b9a62aa788bf58))
+
 ## [2.23.0](https://github.com/promhippie/scw_exporter/compare/v2.22.0...v2.23.0) (2026-12-07)
 
 ### Features
