@@ -1,5 +1,18 @@
 # Changelog
 
+## [2.26.0](https://github.com/promhippie/scw_exporter/compare/v2.25.0...v2.26.0) (2026-12-28)
+
+### Features
+
+* **minor:** update module github.com/urfave/cli/v3 to v3.17.0 ([#460](https://github.com/promhippie/scw_exporter/issues/460)) ([4316270](https://github.com/promhippie/scw_exporter/commit/431627041c07097d484d33e520ba2548911266ef))
+
+### Bugfixes
+
+* **patch:** update module github.com/urfave/cli/v3 to v3.16.1 ([#453](https://github.com/promhippie/scw_exporter/issues/453)) ([c2345c6](https://github.com/promhippie/scw_exporter/commit/c2345c678425c9fd0886d9638818f434af72f07c))
+* **patch:** update module github.com/urfave/cli/v3 to v3.16.2 ([#456](https://github.com/promhippie/scw_exporter/issues/456)) ([14d5559](https://github.com/promhippie/scw_exporter/commit/14d55592070593806ad213e7fb8bdc75bd3e0b6b))
+* **patch:** update module github.com/urfave/cli/v3 to v3.16.3 ([#459](https://github.com/promhippie/scw_exporter/issues/459)) ([67f968c](https://github.com/promhippie/scw_exporter/commit/67f968c3bbe87b7d565303d94d1edb6ea3caf3de))
+* **patch:** update module github.com/urfave/cli/v3 to v3.17.1 ([#462](https://github.com/promhippie/scw_exporter/issues/462)) ([dde78e1](https://github.com/promhippie/scw_exporter/commit/dde78e1ea9240ea18ec6e613c372e8df3d4b215a))
+
 ## [2.25.0](https://github.com/promhippie/scw_exporter/compare/v2.24.0...v2.25.0) (2026-12-21)
 
 ### Features
